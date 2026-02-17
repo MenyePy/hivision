@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - HiVision Online Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html"><h1>HiVision Academy</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="faq.html" class="active">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="currency-toggle">
+                    <button id="currencyBtn" class="currency-btn">
+                        <span id="currencyText">USD</span> | Switch to <span id="alternateCurrency">NGN</span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to common questions about HiVision Academy</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <!-- Search Box -->
+            <div class="faq-search">
+                <input type="text" id="faqSearch" placeholder="Search for questions..." />
+            </div>
+
+            <!-- FAQ Categories -->
+            <div class="faq-categories">
+                <button class="category-btn active" data-category="all">All Questions</button>
+                <button class="category-btn" data-category="general">General</button>
+                <button class="category-btn" data-category="enrollment">Enrollment</button>
+                <button class="category-btn" data-category="payment">Payment & Billing</button>
+                <button class="category-btn" data-category="classes">Classes & Scheduling</button>
+                <button class="category-btn" data-category="technical">Technical</button>
+            </div>
+
+            <!-- FAQ Items -->
+            <div class="faq-container">
+                <!-- General Questions -->
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h3>What is HiVision Academy?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>HiVision Academy is an online learning platform offering three main programs: Programming courses, Igbo language learning, and specialized Individual Learning Programs for children with unique learning needs. We provide flexible, high-quality education through live online sessions with expert instructors.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h3>Who can enroll in HiVision Academy courses?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our courses are open to learners of all ages and backgrounds. Programming courses are suitable for teens and adults, Igbo language courses welcome anyone interested in learning the language, and our Individual Learning Program is designed for children with special learning needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h3>What makes HiVision Academy different from other online learning platforms?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We focus on live, interactive sessions with small class sizes to ensure personalized attention. Our instructors are experienced professionals who are passionate about teaching. We also offer specialized programs for diverse learning needs, flexible scheduling, and comprehensive support throughout your learning journey.</p>
+                    </div>
+                </div>
+
+                <!-- Enrollment Questions -->
+                <div class="faq-item" data-category="enrollment">
+                    <div class="faq-question">
+                        <h3>How do I enroll in a course?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Enrollment is easy! Simply click the "Book a Session" button on your desired course page, which will take you to our Google Calendar booking system. Choose a time that works for you, complete the booking form, and you'll receive a confirmation email with all the details.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="enrollment">
+                    <div class="faq-question">
+                        <h3>Do I need any prior experience to enroll?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No prior experience is required for our beginner-level courses. For programming, we offer courses for all levels from complete beginners to advanced learners. For Igbo language, we welcome students with no previous knowledge. Our Individual Learning Program is customized to each child's current level and needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="enrollment">
+                    <div class="faq-question">
+                        <h3>What equipment or materials do I need?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You'll need a computer or tablet with a stable internet connection, a webcam, and a microphone (or headset). For programming courses, you may need to install specific software, which we'll guide you through. All other learning materials will be provided digitally.</p>
+                    </div>
+                </div>
+
+                <!-- Payment & Billing Questions -->
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <h3>How much do the courses cost?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our courses are offered as monthly subscriptions:
+                        <ul>
+                            <li><strong>Programming Course:</strong> $20/month (₦32,000/month)</li>
+                            <li><strong>Igbo Language Course:</strong> $16/month (₦25,000/month)</li>
+                            <li><strong>Individual Learning Program:</strong> $65/month (₦104,000/month)</li>
+                        </ul>
+                        All prices are subject to change. Current pricing is always displayed on our website.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <h3>What payment methods do you accept?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept major credit cards (Visa, MasterCard, American Express), debit cards, and PayPal. For Nigerian students, we also accept local payment methods including bank transfers and mobile money.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <h3>What is your refund policy?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a full refund if you cancel your subscription within 1 week (7 days) of your initial enrollment. After the first week, refunds are calculated on a pro-rata basis for the unused portion of your subscription. To request a refund, please contact our support team at info@hivisionacademy.com.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <h3>How do I cancel my subscription?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can cancel your subscription at any time by contacting our support team via email at info@hivisionacademy.com or through the contact form. If you cancel within the first week, you'll receive a full refund. Cancellations made after the first week will be processed according to our refund policy.</p>
+                    </div>
+                </div>
+
+                <!-- Classes & Scheduling Questions -->
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>How are classes conducted?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our classes are conducted live online via video conferencing platforms like Zoom or Google Meet. You'll interact with your instructor and classmates in real-time, participate in discussions, complete exercises, and receive immediate feedback.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>What if I miss a class?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We understand that life happens! If you miss a scheduled class, you can reschedule it for a later date before your next scheduled session. Simply contact your instructor or our support team to arrange a make-up class. We want to ensure you don't fall behind in your learning.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>Can I reschedule a class?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer flexible scheduling. If you need to reschedule a class, please notify us at least 24 hours in advance. You can reschedule through our booking system or by contacting your instructor directly.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>How long are the classes?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Class duration varies by program:
+                        <ul>
+                            <li><strong>Programming:</strong> Typically 60-90 minutes per session</li>
+                            <li><strong>Igbo Language:</strong> 60 minutes per session</li>
+                            <li><strong>Individual Learning Program:</strong> 45-60 minutes per session (customized to the child's needs)</li>
+                        </ul>
+                        Specific details will be provided when you book your sessions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>How many classes are included in the monthly subscription?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The number of classes per month depends on your chosen program and schedule. Typically, subscriptions include 4-8 sessions per month. Exact details will be provided during the enrollment process and can be customized based on your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="classes">
+                    <div class="faq-question">
+                        <h3>Are classes recorded?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, most classes are recorded (with student privacy in mind) and made available to enrolled students for review. This allows you to revisit concepts and catch up on any missed content. Recordings are typically available for 30 days after the class.</p>
+                    </div>
+                </div>
+
+                <!-- Technical Questions -->
+                <div class="faq-item" data-category="technical">
+                    <div class="faq-question">
+                        <h3>What are the technical requirements for online classes?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Minimum requirements:
+                        <ul>
+                            <li>Computer or tablet (Windows, Mac, or iPad)</li>
+                            <li>Stable internet connection (minimum 5 Mbps download speed)</li>
+                            <li>Webcam (built-in or external)</li>
+                            <li>Microphone and speakers (or headset recommended)</li>
+                            <li>Updated web browser (Chrome, Firefox, Safari, or Edge)</li>
+                        </ul>
+                        For programming courses, additional software may be required, which we'll help you install.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical">
+                    <div class="faq-question">
+                        <h3>What if I experience technical difficulties during a class?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We provide technical support before and during classes. If you experience issues, contact our support team immediately. We can help troubleshoot problems, and if necessary, arrange a make-up session. We also provide technical setup guides to help you prepare.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical">
+                    <div class="faq-question">
+                        <h3>Can I access classes from a mobile phone?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While it's technically possible to join classes from a smartphone, we recommend using a computer or tablet for the best learning experience. Some course activities (especially programming) require a larger screen and keyboard for optimal participation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h3>Still have questions?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If you didn't find the answer you were looking for, please don't hesitate to reach out! Contact us at <a href="mailto:info@hivisionacademy.com">info@hivisionacademy.com</a> or visit our <a href="contact.html">Contact page</a>. We're here to help!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HiVision Academy</h3>
+                    <p>Empowering learners worldwide with quality online education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HiVision Online Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FAQ accordion functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-toggle').textContent = '+';
+                });
+                
+                // Toggle current item
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                    question.querySelector('.faq-toggle').textContent = '−';
+                }
+            });
+        });
+
+        // Category filter
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const category = btn.dataset.category;
+                
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // Filter FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (category === 'all' || item.dataset.category === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Search functionality
+        document.getElementById('faqSearch').addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            document.querySelectorAll('.faq-item').forEach(item => {
+                const question = item.querySelector('.faq-question h3').textContent.toLowerCase();
+                const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+                
+                if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

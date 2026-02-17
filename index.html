@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiVision Online Academy - Learn, Grow, Excel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html"><h1>HiVision Academy</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="currency-toggle">
+                    <button id="currencyBtn" class="currency-btn">
+                        <span id="currencyText">USD</span> | Switch to <span id="alternateCurrency">NGN</span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">You can learn anything.</h1>
+                <p class="hero-subtitle">Empowering young minds through coding, culture, and personalized learning. Where every child's potential meets expert instruction.</p>
+                <a href="#courses" class="cta-button">Get Started</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop" alt="Students learning online" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Explore Our Programs</h2>
+            <p class="section-subtitle">Choose the perfect learning path for you</p>
+            
+            <div class="course-grid">
+                <!-- Programming Course -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop" alt="Programming" />
+                    </div>
+                    <h3>Learn Programming</h3>
+                    <p class="course-description">Master coding skills from beginner to advanced. Learn web development, algorithms, and more.</p>
+                    <div class="course-price">
+                        <span class="price usd-price">$20</span>
+                        <span class="price ngn-price" style="display: none;">₦32,000</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="course-features">
+                        <li>✓ Live interactive sessions</li>
+                        <li>✓ Project-based learning</li>
+                        <li>✓ Career guidance</li>
+                        <li>✓ Certificate upon completion</li>
+                    </ul>
+                    <a href="https://calendar.app.google/yfmA8dzEUBNrsVaT6" target="_blank" class="book-button">Book a Session</a>
+                </div>
+
+                <!-- Igbo Language Course -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&h=300&fit=crop" alt="Igbo Language" />
+                    </div>
+                    <h3>Learn Igbo</h3>
+                    <p class="course-description">Connect with your heritage or explore a new language. Learn Igbo through engaging lessons.</p>
+                    <div class="course-price">
+                        <span class="price usd-price">$16</span>
+                        <span class="price ngn-price" style="display: none;">₦25,000</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="course-features">
+                        <li>✓ Native speaker instructors</li>
+                        <li>✓ Cultural immersion</li>
+                        <li>✓ Speaking & writing practice</li>
+                        <li>✓ Flexible scheduling</li>
+                    </ul>
+                    <button class="book-button book-button-disabled" disabled>Coming Soon</button>
+                    <p class="coming-soon-note">Booking link will be available soon</p>
+                </div>
+
+                <!-- Special Education Course -->
+                <div class="course-card featured">
+                    <div class="featured-badge">Personalized</div>
+                    <div class="course-icon">
+                        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=300&fit=crop" alt="Individual Learning" />
+                    </div>
+                    <h3>Individual Learning Program</h3>
+                    <p class="course-description">Specialized one-on-one instruction tailored for children with unique learning needs.</p>
+                    <div class="course-price">
+                        <span class="price usd-price">$65</span>
+                        <span class="price ngn-price" style="display: none;">₦104,000</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="course-features">
+                        <li>✓ 1-on-1 personalized attention</li>
+                        <li>✓ Customized learning plans</li>
+                        <li>✓ Experienced special educators</li>
+                        <li>✓ Progress tracking & reports</li>
+                    </ul>
+                    <button class="book-button book-button-disabled" disabled>Coming Soon</button>
+                    <p class="coming-soon-note">Booking link will be available soon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose HiVision Academy?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from experienced professionals passionate about teaching</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Learn Anywhere</h3>
+                    <p>Access quality education from the comfort of your home</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Book sessions that fit your schedule with our easy booking system</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Quality education at competitive monthly subscription rates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Learning Journey?</h2>
+            <p>Join thousands of students achieving their goals with HiVision Academy</p>
+            <a href="#courses" class="cta-button cta-button-white">Explore Courses</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HiVision Academy</h3>
+                    <p>Empowering learners worldwide with quality online education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HiVision Online Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
